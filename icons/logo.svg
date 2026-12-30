@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#C0143C"/>
+  <circle cx="256" cy="256" r="178" fill="#FFFFFF"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#C0143C" stroke-width="8" stroke-dasharray="2 18" stroke-linecap="round"/>
+  <!-- fork -->
+  <rect x="182" y="140" width="7" height="62" rx="3.5" fill="#C0143C"/>
+  <rect x="195" y="140" width="7" height="62" rx="3.5" fill="#C0143C"/>
+  <rect x="208" y="140" width="7" height="62" rx="3.5" fill="#C0143C"/>
+  <rect x="182" y="196" width="33" height="22" rx="10" fill="#C0143C"/>
+  <rect x="192" y="210" width="13" height="162" rx="6.5" fill="#C0143C"/>
+  <!-- knife -->
+  <path d="M306 270 L306 190 Q306 150 313 132 Q320 150 320 190 L320 270 Z" fill="#C0143C"/>
+  <rect x="306" y="266" width="14" height="106" rx="7" fill="#C0143C"/>
+</svg>
